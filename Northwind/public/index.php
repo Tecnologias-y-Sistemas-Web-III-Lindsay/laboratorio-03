@@ -13,7 +13,7 @@
         <label for="end_date">Fecha de Fin (YYYY-MM-DD):</label>
         <input type="date" id="end_date" name="end_date" required><br><br>
         
-        <input type="submit" value="Generar PDF">
+        <input type="submit" value="Generar PDF lindsay">
     </form>
 </body>
 </html>

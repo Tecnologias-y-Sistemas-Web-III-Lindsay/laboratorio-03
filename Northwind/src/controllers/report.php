@@ -32,9 +32,9 @@ $pdf->Ln(10);
 
 // Encabezado de tabla
 $pdf->SetFont('Arial', 'B', 10);
-$pdf->Cell(20, 10, "Factura #", 1);
+$pdf->Cell(20, 10, "Factura # numero", 1);
 $pdf->Cell(30, 10, "Fecha", 1);
-$pdf->Cell(60, 10, "Empleado", 1);
+$pdf->Cell(60, 10, "Empleado empleaado", 1);
 $pdf->Cell(30, 10, "Total", 1);
 $pdf->Ln();
 
